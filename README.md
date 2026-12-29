@@ -1,7 +1,7 @@
  
 <div align="center">
 
-💜 BHOOMI SADHVANI
+<h1 style="font-size: 50px;"> 💜 BHOOMI SADHVANI ♡</h1>
 
 Full Stack Developer | Computer Science Student
 
@@ -40,16 +40,6 @@ i enjoy learning new things, experimenting with code, and creating little projec
 | 🌱 [Node.js Learning](https://github.com/bhoomisadhvani/Node_js) | my backend learning journey |
 
 ### my github corner ♡
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=bhoomisadhvani&show_icons=true&hide_border=true&bg_color=FFF8FC&title_color=C084A6&icon_color=D8A7CA&text_color=8B7B87" width="48%" />
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=bhoomisadhvani&layout=compact&hide_border=true&bg_color=FFF8FC&title_color=C084A6&text_color=8B7B87" width="48%" />
-
-</div>
-
----
 
 <div align="center">
 
