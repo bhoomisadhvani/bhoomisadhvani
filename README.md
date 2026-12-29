@@ -1,80 +1,50 @@
  
 <div align="center">
 
-# 💜 BHOOMI SADHVANI
+💜 BHOOMI SADHVANI
+*computer science student • web development *
 
-### `Full Stack Developer | Computer Science Student`
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=C084FC&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub+Profile;Building+Modern+Web+Applications;Learning+Backend+%26+AI+Technologies;Code+%7C+Create+%7C+Innovate" />
-
-[![GitHub](https://img.shields.io/badge/GitHub-Profile-8B5CF6?style=for-the-badge&logo=github)](https://github.com/bhoomisadhvani)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-A855F7?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/)
+<img src="https://capsule-render.vercel.app/api?type=soft&color=F3E8FF&height=100&section=header&text=welcome%20to%20my%20little%20corner&fontSize=22&fontColor=7E668F" width="100%"/>
 
 </div>
 
----
+### a little about me 🌷
 
-## 👩‍💻 About Me
+hey! i'm bhoomi, a bachelor of computer science student from bhavnagar, india.
 
-Hello! I'm Bhoomi Sadhvani, a Bachelor of Computer Science student passionate about web development and technology.
+i enjoy learning new things, experimenting with code, and creating little projects along the way. currently exploring backend development and trying to get better every day.
 
-- 🎓 Computer Science Student at Bhavnagar University
-- 💻 Full Stack Web Development Learner
-- 🌱 Currently learning Node.js, Express.js, MongoDB
-- 🤖 Exploring AI-Enabled Full Stack Development
-- ✨ Interested in creating real-world projects
+- 🎀 learning full stack web development
+- 🌱 currently exploring node.js, express.js & mongodb
+- 💻 love building simple and useful web applications
+- ☁️ interested in AI-enabled development
+- ♡ still learning, still growing, and turning my little ideas into something real
 
----
-
-## ⚡ My Tech Arsenal
+### things i've been working with
 
 <div align="center">
 
-| Frontend | Backend | Database |
-|---|---|---|
-| HTML5 | Node.js | MongoDB |
-| CSS3 | Express.js | |
-| Bootstrap | EJS | |
-| JavaScript | | |
+<img src="https://skillicons.dev/icons?i=html,css,bootstrap,js,nodejs,express,mongodb,ejs,c,cpp,git,github,vscode&theme=light" />
 
 </div>
 
-<div align="center">
+### little projects i've made ✿
 
-<img src="https://skillicons.dev/icons?i=html,css,bootstrap,js,nodejs,express,mongodb,c,cpp,git,github,vscode&theme=dark" />
+| project | a little about it |
+|---|---|
+| 🌦️ [Weather API](https://github.com/bhoomisadhvani) | checking the weather with API |
+| 📝 [Task Manager](https://github.com/bhoomisadhvani/Js_Task_Manager) | keeping tasks organized |
+| 🎮 [JavaScript Quiz App](https://github.com/bhoomisadhvani/js_quiz_app) | a little quiz with a timer |
+| 🛍️ [ShopNova Cart](https://github.com/bhoomisadhvani) | shopping cart using JavaScript |
+| 🌱 [Node.js Learning](https://github.com/bhoomisadhvani/Node_js) | my backend learning journey |
 
-</div>
-
----
-
-## 🚀 Projects I've Built
-
-### 🌦️ Weather API
-Weather application using JavaScript and API integration.
-
-### 🧠 JavaScript Quiz App
-Interactive quiz application with questions, timer and score functionality.
-
-### 📝 Task Manager
-Task management application using JavaScript and LocalStorage.
-
-### 🛍️ ShopNova Shopping Cart
-Shopping cart project with product management and cart functionality.
-
-### ⚙️ EJS CRUD Application
-Student management system using Node.js, Express.js and EJS.
-
----
-
-## 📈 GitHub Analytics
+### my github corner ♡
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=bhoomisadhvani&show_icons=true&theme=tokyonight&hide_border=true" width="48%" />
+<img src="https://github-readme-stats.vercel.app/api?username=bhoomisadhvani&show_icons=true&hide_border=true&bg_color=FFF8FC&title_color=C084A6&icon_color=D8A7CA&text_color=8B7B87" width="48%" />
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=bhoomisadhvani&layout=compact&theme=tokyonight&hide_border=true" width="48%" />
-
-<img src="https://streak-stats.demolab.com?user=bhoomisadhvani&theme=tokyonight&hide_border=true" width="70%" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=bhoomisadhvani&layout=compact&hide_border=true&bg_color=FFF8FC&title_color=C084A6&text_color=8B7B87" width="48%" />
 
 </div>
 
@@ -82,10 +52,8 @@ Student management system using Node.js, Express.js and EJS.
 
 <div align="center">
 
-### 🌌 Let's Build Something Amazing!
+♡ *learning at my own pace, one line of code at a time.*
 
-**"Turning ideas into code, and code into reality."**
-
-💜 Thank you for visiting my profile!
+thanks for stopping by 🌸
 
 </div>
