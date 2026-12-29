@@ -1,12 +1,13 @@
  
-<div align="center">
+div align="center">
 
 💜 BHOOMI SADHVANI
-*computer science student • web development *
 
-<img src="https://capsule-render.vercel.app/api?type=soft&color=F3E8FF&height=100&section=header&text=welcome%20to%20my%20little%20corner&fontSize=22&fontColor=7E668F" width="100%"/>
+Full Stack Developer | Computer Science Student
 
-</div>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=C084FC&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub+Profile;Building+Modern+Web+Applications;Learning+Backend+%26+AI+Technologies;Code+%7C+Create+%7C+Innovate" />
+
+
 
 ### a little about me 🌷
 
