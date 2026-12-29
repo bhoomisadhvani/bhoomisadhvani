@@ -1,5 +1,5 @@
  
-div align="center">
+<div align="center">
 
 💜 BHOOMI SADHVANI
 
@@ -7,7 +7,7 @@ Full Stack Developer | Computer Science Student
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=C084FC&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub+Profile;Building+Modern+Web+Applications;Learning+Backend+%26+AI+Technologies;Code+%7C+Create+%7C+Innovate" />
 
-
+</div>
 
 ### a little about me 🌷
 
